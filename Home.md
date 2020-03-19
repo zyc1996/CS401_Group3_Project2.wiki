@@ -6,6 +6,7 @@ This Address Book Application allows a user to keep track of their contact infor
 
 - [Description](https://github.com/zyc1996/CS401_Group3_Project2/wiki/Description)
 - [Java Documentation](https://github.com/zyc1996/CS401_Group3_Project2/wiki/Java-Documentation)
+- [Commit History](https://github.com/zyc1996/CS401_Group3_Project2/wiki/Commit-History)
 - [Code Design](https://github.com/zyc1996/CS401_Group3_Project2/wiki/Design)
 - [Working Instances](https://github.com/zyc1996/CS401_Group3_Project2/wiki/Working-Instances)
 - [Video Demonstration](https://github.com/zyc1996/CS401_Group3_Project2/wiki/Video-Demonstration)
