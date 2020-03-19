@@ -1,4 +1,7 @@
-Project Description Goes Here
+### Project Overview
+
+## State of System
+- Notes here
 
 Include
 - State of System (Details about what parts work, what parts don't, etc)
