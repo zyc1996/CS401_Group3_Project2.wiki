@@ -8,7 +8,7 @@ Throughout our testing, we ran into many issues that we worked together to resol
 
 We tested and resolved these as thoroughly as we could as they arose. To our knowledge, we haven't run into these again, but we cannot be sure of everything else.
 
-Additionally, other aspects of the design/use-flow of the program are not ideal, such as the fact that editing an entry shows blank on each field, but in the use of our program that just means they will not be modified. In the case of something like this, again it is not ideal, but also not breaking either, just unintuitive. Given more time we would work to find more intuitive and easier ways to use the program.
+Additionally, other aspects of the design/use-flow of the program are not ideal, such as the fact that editing an entry shows blank on each field, but in the use of our program that just means they will not be modified. In the case of something like this, again it is not ideal, but also not breaking either, just unintuitive. Given more time we would work to program more intuitive and easier ways to use the program.
 
 ## List of Classes
 ### Main:
