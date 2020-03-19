@@ -1,9 +1,10 @@
-- Interface Design
+## - Interface Design
 
 Show mockup screenshots (Before coding anything)
 
-Show screenshot of Working interface
+### Working interface:
+![](https://i.imgur.com/Xdw6Goi.png)
 
-- Code Design
+## - Code Design
 
-Show pic of the UML class diagram here
+![](https://imgur.com/hlT3oV9.png)
