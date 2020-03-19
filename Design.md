@@ -3,7 +3,7 @@
 ### Mockups:
 (Show mockups Pics here)
 
-### Working interface:
+### Working Interface:
 ![](https://i.imgur.com/Xdw6Goi.png)
 
 ## - Code Design (UML)
