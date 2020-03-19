@@ -5,16 +5,17 @@ Include
 -- Updating an entry using the edit button will update on the left side, but not the right side for the "found" results
 - List of Classes (Give their purpose, what they do, algorithm info and efficiency and explanation)
 
-Main:
+## List of Classes
+### Main:
 - AddressBookApplication - Creates the GUI, which was built using Java Swing, and starts it with its init method
 
-Data Classes:
+### Data Classes:
 - Name - A class to store a first name and a last name as strings
 - Address - A class to store a street, city, state, and zip code as strings and the zip code as an int
 - AddressEntry - A class that stores a Name and an Address with some additional information for phone number and email address
 - AddressBook - A class to store a collection of AddressEntry objects, along with specific methods to interact with the data of the address book and host it on our database
 
-GUI Classes:
+### GUI Classes:
 - AddressBookGui - Our main GUI that loads all the buttons and JList panels to view addresses
 - AddressEntryRenderer - A custom renderer used by the AddressBookGui and other dialogs to display Address Entries
 - AddDialog - Dialog to add a new entry
@@ -23,7 +24,7 @@ GUI Classes:
 - RemoveDialog - Dialog to find entries for removal
 - MatchingDialog - In-between dialog after remove to select from multiple matching entries which to remove
 
-JUnit Testing Classes:
+### JUnit Testing Classes:
 Data:
 - NameTest
 - AddressTest
