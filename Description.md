@@ -41,4 +41,5 @@ GUI:
 
 Dialogs were not tested for the same reason above.
 
+## Our Scrum Board
 ![Our Scrum Board](https://imgur.com/5CYEAKM.png)
