@@ -2,7 +2,7 @@ Welcome to the Address Book Application GUI wiki!
 
 Links:
 
-- Description
+- [Description](https://github.com/zyc1996/CS401_Group3_Project2/wiki/Description)
 - Java Documentation
 - Code Design
 - Working Instances
