@@ -1,12 +1,14 @@
 # Project Overview
 
 ## State of System
-- Notes here
+Throughout our testing, we ran into many issues that we worked together to resolve. Examples of this included:
+1. Discovering runtime exceptions, which we solved with try/catch exception handling.
+2. Discovering null pointer exceptions, which we solved with null checking.
+3. Display failing to update with new data under specific cases, such as when editing with entries on the right side of the GUI, which we solved by adding refresh checks to the main GUI.
 
-Include
-- State of System (Details about what parts work, what parts don't, etc)
--- Updating an entry using the edit button will update on the left side, but not the right side for the "found" results
-- List of Classes (Give their purpose, what they do, algorithm info and efficiency and explanation)
+We tested and resolved these as thoroughly as we could as they arose. To our knowledge, we haven't run into these again, but we cannot be sure of everything else.
+
+Additionally, other aspects of the design/use-flow of the program are not ideal, such as the fact that editing an entry shows blank on each field, but in the use of our program that just means they will not be modified. In the case of something like this, again it is not ideal, but also not breaking either, just unintuitive. Given more time we would work to find more intuitive and easier ways to use the program.
 
 ## List of Classes
 ### Main:
@@ -35,11 +37,8 @@ Data:
 - AddressBookTest
 
 GUI:
-- AddressBookGuiTest
-- AddDialogTest
-- EditDialogTest
-- FindDialogTest
-- RemoveDialogTest
-- MatchingDialogTest
+- AddressBookGuiTest - Only the helper methods were tested, UI/ActionListener tests were not tested due to lack of a UI testing framework.
+
+Dialogs were not tested for the same reason above.
 
 ![Our Scrum Board](https://imgur.com/5CYEAKM)
